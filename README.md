@@ -116,3 +116,7 @@ docs/         Public explanation of profiles, safety model, and CLI flow
 - Add profile metadata files for richer catalog descriptions.
 - Add screenshot or terminal recording examples after sanitization.
 - Add optional docs for adapting profiles to team-specific MCP servers safely.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
