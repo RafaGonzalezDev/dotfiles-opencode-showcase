@@ -1,0 +1,229 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "bg": "#182421",
+    "bgSelected": "#21352f",
+    "bgUserMessage": "#1e2d29",
+    "bgToolPending": "#1c2926",
+    "bgToolSuccess": "#1d3028",
+    "bgToolError": "#302323",
+    "bgCustomMessage": "#20312c",
+    "accent": "#A8E6C1",
+    "accentLight": "#D2F5DF",
+    "accentDark": "#84C7A1",
+    "secondary": "#A9C9A5",
+    "tertiary": "#9DDCD8",
+    "success": "#B8DDAA",
+    "error": "#F3B79E",
+    "warning": "#EACB82",
+    "bash": "#EACB82",
+    "muted": "#a9bdb4",
+    "dim": "#849a91",
+    "borderMuted": "#435e55",
+    "thinkingOff": "#435e55",
+    "thinkingMinimal": "#849a91",
+    "operator": "#d2e6dc"
+  },
+  "theme": {
+    "primary": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "secondary": {
+      "dark": "secondary",
+      "light": "secondary"
+    },
+    "accent": {
+      "dark": "accentLight",
+      "light": "accentLight"
+    },
+    "error": {
+      "dark": "error",
+      "light": "error"
+    },
+    "warning": {
+      "dark": "warning",
+      "light": "warning"
+    },
+    "success": {
+      "dark": "success",
+      "light": "success"
+    },
+    "info": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "text": {
+      "dark": "operator",
+      "light": "operator"
+    },
+    "textMuted": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "background": {
+      "dark": "bg",
+      "light": "bg"
+    },
+    "backgroundPanel": {
+      "dark": "bgSelected",
+      "light": "bgSelected"
+    },
+    "backgroundElement": {
+      "dark": "bgCustomMessage",
+      "light": "bgCustomMessage"
+    },
+    "border": {
+      "dark": "accentDark",
+      "light": "accentDark"
+    },
+    "borderActive": {
+      "dark": "accentLight",
+      "light": "accentLight"
+    },
+    "borderSubtle": {
+      "dark": "borderMuted",
+      "light": "borderMuted"
+    },
+    "diffAdded": {
+      "dark": "success",
+      "light": "success"
+    },
+    "diffRemoved": {
+      "dark": "error",
+      "light": "error"
+    },
+    "diffContext": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "diffHunkHeader": {
+      "dark": "dim",
+      "light": "dim"
+    },
+    "diffHighlightAdded": {
+      "dark": "success",
+      "light": "success"
+    },
+    "diffHighlightRemoved": {
+      "dark": "error",
+      "light": "error"
+    },
+    "diffAddedBg": {
+      "dark": "bgToolSuccess",
+      "light": "bgToolSuccess"
+    },
+    "diffRemovedBg": {
+      "dark": "bgToolError",
+      "light": "bgToolError"
+    },
+    "diffContextBg": {
+      "dark": "bgToolPending",
+      "light": "bgToolPending"
+    },
+    "diffLineNumber": {
+      "dark": "dim",
+      "light": "dim"
+    },
+    "diffAddedLineNumberBg": {
+      "dark": "bgToolSuccess",
+      "light": "bgToolSuccess"
+    },
+    "diffRemovedLineNumberBg": {
+      "dark": "bgToolError",
+      "light": "bgToolError"
+    },
+    "markdownText": {
+      "dark": "operator",
+      "light": "operator"
+    },
+    "markdownHeading": {
+      "dark": "warning",
+      "light": "warning"
+    },
+    "markdownLink": {
+      "dark": "accentLight",
+      "light": "accentLight"
+    },
+    "markdownLinkText": {
+      "dark": "dim",
+      "light": "dim"
+    },
+    "markdownCode": {
+      "dark": "tertiary",
+      "light": "tertiary"
+    },
+    "markdownBlockQuote": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "markdownEmph": {
+      "dark": "warning",
+      "light": "warning"
+    },
+    "markdownStrong": {
+      "dark": "warning",
+      "light": "warning"
+    },
+    "markdownHorizontalRule": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "markdownListItem": {
+      "dark": "tertiary",
+      "light": "tertiary"
+    },
+    "markdownListEnumeration": {
+      "dark": "tertiary",
+      "light": "tertiary"
+    },
+    "markdownImage": {
+      "dark": "accentLight",
+      "light": "accentLight"
+    },
+    "markdownImageText": {
+      "dark": "dim",
+      "light": "dim"
+    },
+    "markdownCodeBlock": {
+      "dark": "success",
+      "light": "success"
+    },
+    "syntaxComment": {
+      "dark": "dim",
+      "light": "dim"
+    },
+    "syntaxKeyword": {
+      "dark": "secondary",
+      "light": "secondary"
+    },
+    "syntaxFunction": {
+      "dark": "warning",
+      "light": "warning"
+    },
+    "syntaxVariable": {
+      "dark": "accentLight",
+      "light": "accentLight"
+    },
+    "syntaxString": {
+      "dark": "success",
+      "light": "success"
+    },
+    "syntaxNumber": {
+      "dark": "secondary",
+      "light": "secondary"
+    },
+    "syntaxType": {
+      "dark": "tertiary",
+      "light": "tertiary"
+    },
+    "syntaxOperator": {
+      "dark": "operator",
+      "light": "operator"
+    },
+    "syntaxPunctuation": {
+      "dark": "muted",
+      "light": "muted"
+    }
+  }
+}
