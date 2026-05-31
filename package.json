@@ -1,0 +1,29 @@
+{
+  "name": "dotfiles-opencode-showcase",
+  "version": "0.1.0",
+  "description": "Sanitized showcase of an OpenCode profile installer with role-based agentic development workflows.",
+  "license": "MIT",
+  "private": false,
+  "scripts": {
+    "postinstall": "npm --prefix cli install",
+    "build": "npm --prefix cli run build",
+    "test": "npm --prefix cli test",
+    "check": "npm run build && npm test",
+    "start": "npm --prefix cli run start",
+    "setup": "npm run start"
+  },
+  "keywords": [
+    "opencode",
+    "coding-agent",
+    "agentic-workflows",
+    "developer-tools",
+    "profile-management",
+    "typescript",
+    "nodejs",
+    "ink",
+    "automation"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
